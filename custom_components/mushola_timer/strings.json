@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adzan Timer Switch",
+        "description": "Set up automatic LED switch control based on prayer times for your mushola.",
+        "data": {
+          "switch_entity": "Tuya switch entity ID (e.g. switch.led_mushola_switch_1)",
+          "led_on_before_adzan": "Minutes before adzan to turn LED ON",
+          "led_off_after_adzan": "Minutes after adzan to turn LED OFF",
+          "latitude": "Latitude (defaults to HA config)",
+          "longitude": "Longitude (defaults to HA config)"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "[%key:common::config_flow::abort::single_instance_allowed%]"
+    }
+  }
+}

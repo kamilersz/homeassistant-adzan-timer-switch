@@ -1,0 +1,13 @@
+{
+  "domain": "mushola_timer",
+  "name": "Adzan Timer Switch",
+  "codeowners": ["@kamilersz"],
+  "config_flow": true,
+  "documentation": "https://github.com/kamilersz/homeassistant-adzan-timer-switch",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/kamilersz/homeassistant-adzan-timer-switch/issues",
+  "requirements": [],
+  "dependencies": [],
+  "version": "1.0.0"
+}
